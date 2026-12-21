@@ -154,7 +154,7 @@
 * Fix: Incorrect text domain for some plugin strings.
 
 = 3.1.0 = 
-- New: Setting to adjust the aspect ratio of the videos (vertical video support) [Learn More](https://www.youtube.com/watch?v=dKL8t9RtdvA).
+- New: Setting to adjust the aspect ratio of the videos (vertical video support) 
 - Fix: Issue where action bar was sometimes not appearing for lazy loaded Youtube videos.
 - Fix: YouTube playlist item showing loading bar before playing on iOS devices.
 - Fix: Select media dropdown spacing issue on initial load in upcoming WordPress 6.8.

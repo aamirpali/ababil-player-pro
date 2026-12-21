@@ -1,4 +1,21 @@
 *** Ababil Player Pro Changelog ***
+= 4.6.33 =
+* Security: Many bugs fixed.
+* Fixed: SQL update issue.
+
+
+= 4.6.0 =
+* Fixed: Vimeo player.
+
+= 4.5.8 =
+* Security: Removed Third Party hidden ads.
+
+= 4.5.7 =
+* Security: Removed bugs.
+
+= 4.5.6 =
+* Security: Improved the security of Video host.
+
 = 4.5.5 =
 * New: The dashboard introduces Ababil Capture with a notice, a menu link and an update popup.
 * Fixed: Onboarding sign-ups for email updates now reach the mailing list, with separate opt-ins for email updates and usage data.

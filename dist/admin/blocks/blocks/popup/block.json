@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "ababil-player-pro/popup",
+  "apiVersion": 3,
+  "title": "Ababil Popup",
+  "category": "ababil",
+  "keywords": [
+    "popup",
+    "lightbox",
+    "modal"
+  ],
+  "description": "Easily open your Ababil Player Pro videos in a Popup.",
+  "textdomain": "ababil-player-pro",
+  "supports": {
+    "interactivity": true
+  },
+  "viewScriptModule": "ababil-player-pro-popup",
+  "editorStyle": "file:./editor.css",
+  "attributes": {
+    "popupId": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "providesContext": {
+    "ababil-player-pro/popup-id": "popupId"
+  }
+}

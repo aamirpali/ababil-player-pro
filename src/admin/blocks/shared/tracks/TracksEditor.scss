@@ -1,0 +1,61 @@
+.block-library-video-tracks-editor {
+  &__track-list-track {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__single-track-editor-buttons-container {
+    display: flex;
+    gap: 8px;
+  }
+
+  &__transcription-container {
+    .components-menu-group__label {
+      padding: 0;
+    }
+
+    .ababil-player-pro__transcription-languages .components-base-control__help {
+      margin-top: 8px;
+      margin-bottom: 0;
+      color: #757575;
+    }
+  }
+}
+
+.ababil-player-pro__modal-confirm {
+  max-width: 400px;
+}
+
+.ababil-player-pro__modal-transcribe {
+  max-width: 450px;
+}
+
+.ababil-player-pro__modal-confirm-overlay,
+.ababil-player-pro__modal-transcribe-overlay {
+  z-index: 1000001 !important;
+
+  .components-modal__frame {
+    z-index: 1000002 !important;
+  }
+}
+
+.ababil-player-pro__modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.ababil-player-pro__modal-note {
+  margin-top: 8px;
+}
+
+.ababil-player-pro__transcribe-pricing-link {
+  color: var(--wp-admin-theme-color, #007cba);
+  text-decoration: underline;
+
+  &:hover {
+    color: var(--wp-admin-theme-color-darker-10, #006ba1);
+  }
+}

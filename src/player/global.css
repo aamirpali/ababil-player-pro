@@ -1,0 +1,90 @@
+ababil-player-pro:not(.hydrated) {
+	position: relative;
+	background: rgba(0, 0, 0, 0.1);
+	width: 100%;
+	display: block;
+	aspect-ratio: var(--ababil-player-pro-aspect-ratio, 16 / 9);
+}
+
+ababil-player-pro:not(.hydrated) .ababil-loader {
+	display: block;
+}
+
+.ababil-block-video:not(.ababil-sticky-parent) {
+	border-radius: var(--ababil-player-pro-border-radius, 0);
+	overflow: hidden;
+	transform: translateZ(0);
+}
+
+/* Safari-specific fix - disable transform to prevent fullscreen black screen */
+@supports (hanging-punctuation: first) and (font: -apple-system-body) and (-webkit-appearance: none) {
+
+	.ababil-block-video:not(.ababil-sticky-parent) {
+		transform: none;
+	}
+}
+
+.ababil-block-video.ababil-provider-audio {
+	overflow: visible;
+}
+
+.ababil-block-video .ababil-sticky-parent {
+	overflow: auto;
+	transform: none;
+}
+
+/* stylelint-disable-next-line no-descending-specificity */
+.ababil-sticky-parent {
+	z-index: 99998 !important;
+}
+
+.ababil-player-pro-fullscreen-open {
+	z-index: 9999999 !important;
+	overflow: visible !important;
+	transform: none !important;
+}
+
+
+ababil-playlist,
+ababil-player-pro-skeleton,
+ababil-timestamp,
+ababil-video-curtain-ui,
+ababil-search-bar-ui,
+ababil-player-pro-button,
+ababil-cta-overlay-ui,
+ababil-video,
+ababil-action-bar-ui,
+ababil-youtube-subscribe-button,
+ababil-email-overlay-ui,
+ababil-player-pro-spinner,
+/* Hide-list must follow the :not(.hydrated) rule above. */
+/* stylelint-disable no-descending-specificity */
+ababil-action-bar,
+ababil-cta-overlay,
+ababil-email-overlay,
+ababil-bunny,
+ababil-dynamic-overlays,
+ababil-search-bar,
+ababil-youtube,
+ababil-audio,
+ababil-business-skin,
+ababil-floating-pill-skin,
+ababil-modern-skin,
+ababil-muted-overlay,
+ababil-stacked-skin,
+ababil-vimeo,
+ababil-action-bar-controller,
+ababil-cta-overlay-controller,
+ababil-email-overlay-controller,
+ababil-dynamic-overlay-ui,
+ababil-player-pro,
+ababil-playlist-item,
+ababil-playlist-overlay,
+ababil-playlist-ui {
+	visibility: hidden;
+}
+/* stylelint-enable no-descending-specificity */
+
+.hydrated {
+	visibility: inherit;
+}

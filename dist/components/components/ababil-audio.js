@@ -1,0 +1,1 @@
+import{P as AbabilAudio$1,d as defineCustomElement$1}from"./ababil-audio2.js";const AbabilAudio=AbabilAudio$1,defineCustomElement=defineCustomElement$1;export{AbabilAudio,defineCustomElement};

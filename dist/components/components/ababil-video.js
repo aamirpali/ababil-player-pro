@@ -1,0 +1,1 @@
+import{P as AbabilVideo$1,d as defineCustomElement$1}from"./ababil-video2.js";const AbabilVideo=AbabilVideo$1,defineCustomElement=defineCustomElement$1;export{AbabilVideo,defineCustomElement};

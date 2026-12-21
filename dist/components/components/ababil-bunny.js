@@ -1,0 +1,1 @@
+import{P as AbabilBunny$1,d as defineCustomElement$1}from"./ababil-bunny2.js";const AbabilBunny=AbabilBunny$1,defineCustomElement=defineCustomElement$1;export{AbabilBunny,defineCustomElement};

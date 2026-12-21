@@ -1,0 +1,1 @@
+import{P as AbabilStackedSkin$1,d as defineCustomElement$1}from"./ababil-stacked-skin2.js";const AbabilStackedSkin=AbabilStackedSkin$1,defineCustomElement=defineCustomElement$1;export{AbabilStackedSkin,defineCustomElement};

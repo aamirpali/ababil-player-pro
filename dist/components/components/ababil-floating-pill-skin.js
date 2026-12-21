@@ -1,0 +1,1 @@
+import{P as AbabilFloatingPillSkin$1,d as defineCustomElement$1}from"./ababil-floating-pill-skin2.js";const AbabilFloatingPillSkin=AbabilFloatingPillSkin$1,defineCustomElement=defineCustomElement$1;export{AbabilFloatingPillSkin,defineCustomElement};

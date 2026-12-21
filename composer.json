@@ -1,0 +1,29 @@
+{
+  "name": "aamirpali/ababil-player-pro",
+  "description": "A beautiful, fast media player for WordPress.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://github.com/aamirpali",
+  "require": {
+    "php": ">=7.4",
+    "composer/installers": "^2.3",
+    "level-2/dice": "^4.0",
+    "mundschenk-at/check-wp-requirements": "^2.1"
+  },
+  "require-dev": {
+    "typisttech/imposter": "^0.6.1",
+    "typisttech/imposter-plugin": "^0.6.2"
+  },
+  "autoload": {
+    "classmap": [
+      "inc/"
+    ]
+  },
+  "config": {
+    "allow-plugins": {
+      "composer/installers": true,
+      "typisttech/imposter-plugin": true
+    },
+    "sort-packages": true
+  }
+}

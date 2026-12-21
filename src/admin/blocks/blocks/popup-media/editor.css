@@ -1,0 +1,33 @@
+.wp-block-ababil-player-pro-popup-media {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  visibility: visible !important;
+  opacity: 1 !important;
+  margin-top: 25px;
+  min-height: 400px;
+  height: auto;
+  z-index: unset !important;
+  background-color: var(--ababil-popup-background-color, rgb(255, 255, 255));
+}
+
+/* Show the popup overlay inline inside the editor; frontend keeps fixed/hidden */
+.ababil-popup-media-edit .ababil-popup__overlay {
+  position: relative;
+  visibility: visible;
+  opacity: 1;
+  height: auto;
+  padding: 0;
+  z-index: unset;
+  transition: none;
+}
+
+.ababil-popup__content {
+  max-width: 90%;
+  z-index: unset;
+}
+
+.ababil-popup__close-button svg {
+  width: 16px;
+  height: 16px;
+}

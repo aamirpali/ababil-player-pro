@@ -1,0 +1,1 @@
+import{P as AbabilDynamicOverlayUi$1,d as defineCustomElement$1}from"./ababil-dynamic-overlay-ui2.js";const AbabilDynamicOverlayUi=AbabilDynamicOverlayUi$1,defineCustomElement=defineCustomElement$1;export{AbabilDynamicOverlayUi,defineCustomElement};

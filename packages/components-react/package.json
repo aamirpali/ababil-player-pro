@@ -1,0 +1,12 @@
+{
+  "name": "@ababil-player-pro/components-react",
+  "version": "0.0.2",
+  "private": true,
+  "description": "React wrappers for the Ababil Player web components.",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "license": "GPL-2.0-or-later",
+  "peerDependencies": {
+    "react": ">=17"
+  }
+}

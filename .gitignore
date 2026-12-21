@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+build/
+
+# Release archives are attached to GitHub Releases, not committed
+*.zip
+
+# Local/site files and secrets
+.env
+.env.*
+wp-config.php
+*.sql
+*.sql.gz
+*.dump
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

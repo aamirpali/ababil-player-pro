@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "ababil-player-pro/reusable-edit",
+  "apiVersion": 3,
+  "title": "Edit Media",
+  "category": "ababil",
+  "description": "Create a playlist of videos or audio.",
+  "textdomain": "ababil-player-pro",
+  "usesContext": ["ababil-player-pro/playlist-media-id"],
+  "supports": {
+    "inserter": false,
+    "reusable": false,
+    "html": false
+  },
+  "script": "ababil-components"
+}

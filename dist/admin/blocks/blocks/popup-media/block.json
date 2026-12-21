@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "ababil-player-pro/popup-media",
+  "apiVersion": 3,
+  "title": "Media",
+  "category": "ababil",
+  "keywords": [
+    "popup",
+    "media"
+  ],
+  "description": "The media content that displays in the Ababil Popup.",
+  "textdomain": "ababil-player-pro",
+  "parent": [
+    "ababil-player-pro/popup"
+  ],
+  "usesContext": [
+    "ababil-player-pro/popup-id"
+  ],
+  "supports": {
+    "interactivity": true
+  },
+  "style": "file:./style.css",
+  "editorStyle": "file:./editor.css",
+  "viewScript": "ababil-components",
+  "allowedBlocks": [
+    "ababil-player-pro/reusable-display"
+  ]
+}

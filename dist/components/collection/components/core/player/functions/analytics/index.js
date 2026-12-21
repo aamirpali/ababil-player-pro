@@ -1,0 +1,1 @@
+import gaTracking from"./google";import wpTracking from"./wp";import viewTracking from"./views";export default function(i){viewTracking(i),window?.ababilPlayer?.isPremium&&(gaTracking(),wpTracking(i))}

@@ -1,0 +1,1 @@
+import{P as AbabilBusinessSkin$1,d as defineCustomElement$1}from"./ababil-business-skin2.js";const AbabilBusinessSkin=AbabilBusinessSkin$1,defineCustomElement=defineCustomElement$1;export{AbabilBusinessSkin,defineCustomElement};

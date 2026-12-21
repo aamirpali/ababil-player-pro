@@ -1,0 +1,1 @@
+import{P as AbabilModernSkin$1,d as defineCustomElement$1}from"./ababil-modern-skin2.js";const AbabilModernSkin=AbabilModernSkin$1,defineCustomElement=defineCustomElement$1;export{AbabilModernSkin,defineCustomElement};

@@ -1,0 +1,1 @@
+export default function({title:r="",description:e=""}){return`<div class="ababil-player-pro-error" data-timeline-marker>\n  <div>\n    ${r?`<div class="ababil-player-pro-error__title">${r}</div>`:""}\n      ${e?`<div class="ababil-player-pro-error__description">${e}</div>`:""}\n    </div>\n</div>`}

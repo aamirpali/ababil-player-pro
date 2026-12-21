@@ -1,0 +1,1 @@
+export default function({name:e="Untitled",order:t=1,highlight:n=!1}){return`<div class="ababil-player-pro-toc__chapter ${n?"is-highlighted":""}" data-chapter-item>\n  \n  <span class="ababil-player-pro-toc__order">\n    ${t}\n  </span>\n  <span class="ababil-player-pro-toc__name">\n    ${e}\n  </div>\n</div>`}

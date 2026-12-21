@@ -1,0 +1,1 @@
+export default`\n<div class="ababil-player-pro-toc__wrapper">\n    <div class="ababil-player-pro-toc__cover" data-player-toc-cover></div>\n    <div class="ababil-player-pro-toc">\n        <div class="ababil-player-pro-toc__title">${window?.ababilPlayer?.i18n?.chapters||"Chapters"}</div>\n        <div class="ababil-player-pro-toc__list" data-player-toc></div>\n    </div>\n</div>`;

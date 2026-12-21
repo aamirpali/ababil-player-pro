@@ -1,0 +1,11 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "ababil-player-pro/media-hub",
+  "apiVersion": 3,
+  "title": "Ababil Player Pro",
+  "category": "ababil",
+  "keywords": ["video", "audio", "media", "youtube", "vimeo", "bunny", "ababil"],
+  "description": "Allows you to add videos and audio to your site using Ababil Player Pro.",
+  "textdomain": "ababil-player-pro",
+  "script": "ababil-components"
+}

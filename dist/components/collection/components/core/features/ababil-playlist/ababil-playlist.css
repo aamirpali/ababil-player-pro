@@ -1,0 +1,14 @@
+:host {
+  display: block;
+  overflow: hidden;
+}
+
+ababil-player-pro {
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.35s opacity, 0.35s visibility;
+}
+ababil-player-pro.ready {
+  opacity: 1;
+  visibility: visible;
+}
